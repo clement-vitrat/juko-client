@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "95424949626",
+    "project_id": "essai-2a754",
+    "storage_bucket": "essai-2a754.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:95424949626:android:e1d8b1b83582fa8871bac3",
+        "android_client_info": {
+          "package_name": "com.cvitratg.juko"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBT7KLTk-qGwTl3torFmdScgrkGr88sifs"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
